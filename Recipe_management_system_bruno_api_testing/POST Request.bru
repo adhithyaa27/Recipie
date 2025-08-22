@@ -1,0 +1,36 @@
+meta {
+  name: POST Request
+  type: http
+  seq: 1
+}
+
+post {
+  url: http://localhost:8000/api/recipes
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "title": "Veg Pulao",
+    "description": "Fragrant rice cooked with vegetables and spices.",
+    "ingredients": [
+      { "name": "Basmati Rice", "quantity": "1", "unit": "cup" },
+      { "name": "Mixed Veggies", "quantity": "1", "unit": "cup" },
+      { "name": "Ghee", "quantity": "1", "unit": "tbsp" },
+      { "name": "Whole Spices", "quantity": "1", "unit": "tbsp" }
+    ],
+    "instructions": [
+      { "step": 1, "description": "Sauté spices in ghee." },
+      { "step": 2, "description": "Add veggies and rice." },
+      { "step": 3, "description": "Cook with water until done." }
+    ],
+    "cookingTime": 25,
+    "difficulty": "Easy",
+    "servings": 2,
+    "category": "Dinner",
+    "tags": ["rice", "veg", "simple"],
+    "imageUrl": "https://via.placeholder.com/300"
+  }
+  
+}
